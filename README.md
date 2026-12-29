@@ -77,8 +77,8 @@ Scikit-learn 0.23.2+
 ***********************************
 ->Usage:
 
-Clone the repository:[https://github.com/SCMxASI/Image-Classification-using-Convolutional-Neural-Networks-CNNs-on-CIFAR-10-Dataset.git](https://github.com/SCMxASI/Image_Classification-CIFAR-10)
-Install the requirements: pip install -r requirements.txt
+Clone the repository:https://github.com/SCMxASI/Image_Classification-CIFAR-10.git
+\nInstall the requirements: pip install -r requirements.txt
 Run the code: python main.py
 Commit Message Guidelines
 Use the present tense ("Add feature" instead of "Added feature")
